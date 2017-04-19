@@ -1,3 +1,4 @@
+Follow the steps below to add Travis to your project:
 1. step: Go to travis-ci.org and log in with your account
 2. step: Synchronise it with your github account (press Sync account button)
 3. step: Flick the repository switch on under the 
